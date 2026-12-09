@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mallaviawines.netlify.app/sitemap.xml

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/*
+  Tokens de diseño de Mallaviá Wines.
+  Tailwind v4 genera utilidades a partir de estas variables:
+  bg-negro, text-crema, border-dorado, font-display, etc.
+*/
+@theme {
+  --color-negro: #0a0807;
+  --color-negro-suave: #15100e;
+  --color-crema: #ece3d0;
+  --color-crema-tenue: #b3a890;
+  --color-dorado: #b8975a;
+  --color-dorado-tenue: #6f5b38;
+  --color-bordo: #5a1420;
+  --color-bordo-vivo: #7d1f2f;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-negro);
+  color: var(--color-crema);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-negro);
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-dorado);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 60;
+  top: 1rem;
+  left: 1rem;
+  transform: translateY(-160%);
+  padding: 0.75rem 1rem;
+  background: var(--color-crema);
+  color: var(--color-negro);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.error-screen {
+  display: grid;
+  min-height: 100svh;
+  align-content: center;
+  justify-items: start;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: var(--color-negro);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
